@@ -1,3 +1,5 @@
+#This page was copied from a guide for testing purposes only
+
 Welcome to the openapi wiki! the game
 # surfreport/{beachId}
 
